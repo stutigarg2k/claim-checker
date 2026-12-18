@@ -1,0 +1,1 @@
+You can rent maximum of 3 books for 7 days in one order. 

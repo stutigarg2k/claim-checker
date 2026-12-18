@@ -1,0 +1,1 @@
+Books can be rented only for 5 days. The cost of renting per book per day is 40 rupees. All the books must be returned in the same condition as they were rented out. For ay damage, a penalty will be fined, 50 rupees per book. You cannot rent more than 4 books in one order. 
